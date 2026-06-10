@@ -1,0 +1,6 @@
+{
+  "name": "SecondBrain",
+  "description": "AI-powered personal knowledge assistant to capture, organize, and retrieve your notes, PDFs, voice memos, and screenshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

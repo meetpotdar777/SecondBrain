@@ -1,11 +1,25 @@
-<div align="center">
+# SecondBrain 🧠
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Created by **MEET POTDAR**
 
-  <h1>Built with AI Studio</h2>
+SecondBrain is a high-performance personal knowledge management application designed to help you capture, organize, and retain information using AI and modern learning techniques.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Features
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- **AI-Powered Note Taking**: Capture raw thoughts and let Gemini extract key points and summaries.
+- **Automated Flashcards**: Automatically generate flashcards from your notes for active recall.
+- **Spaced Repetition (SRS)**: Uses an SM2-inspired algorithm to schedule reviews and maximize retention.
+- **Knowledge Streak**: Tracks your daily learning habits with a visual progress indicator.
+- **AI Chatbot**: Ask questions directly to your personal knowledge base.
+- **Favorites & Sharing**: Mark important insights and share them instantly.
 
-</div>
+## Tech Stack
+
+- **Kotlin & Jetpack Compose**: Modern Android development.
+- **Room Database**: Local SQL persistence with full-text search capability.
+- **Gemini API**: Advanced AI for summarization and flashcard generation.
+- **Material 3**: A clean, modern, and accessible design system.
+
+## Licensing
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
