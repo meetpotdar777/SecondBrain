@@ -1,4 +1,7 @@
 # SecondBrain 🧠
+
+Created by **MEET POTDAR**
+
 SecondBrain is a high-performance personal knowledge management application designed to help you capture, organize, and retain information using AI and modern learning techniques.
 
 ## Features
